@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1188 422" width="1188" height="422" font-family="Segoe UI, Arial, sans-serif" fill="#193450" role="img" aria-labelledby="title desc">
+<title id="title">Two DXF revisions with an eight-unit slot</title>
+<desc id="desc">The initial revision leaves the slot position open and F1 points up. Revision B adds a 32-unit offset and points the leader into the material. Diagram omits unrelated fields.</desc>
+<rect width="1188" height="422" rx="14" fill="#E8EFF5"/>
+<g transform="translate(12,12)">
+  <rect width="572" height="398" rx="12" fill="#FAFCFE" stroke="#C7D5E3"/>
+  <text x="30" y="39" font-size="19" font-weight="bold" fill="#B83620">A   /   FIRST EXPORT</text>
+  <text x="30" y="73" font-size="23" font-weight="600">Width alone leaves the slot free</text>
+  <path d="M63 160H455V258H259V228H220V258H63Z" fill="#E1EBF4" stroke="#22394F" stroke-width="3" stroke-linejoin="round"/>
+  <g stroke="#8298AA" stroke-width="1.2"><path d="M63 263V314M220 263V314M259 263V314"/></g>
+  <path d="M63 300H220" fill="none" stroke="#B83620" stroke-width="2" stroke-dasharray="6 4"/>
+  <path d="M63 300l12 -3v6ZM220 300l-12 -3v6Z" fill="#B83620"/>
+  <path d="M220 300H259" stroke="#22394F" stroke-width="1.5"/>
+  <path d="M220 300l9 -3v6ZM259 300l-9 -3v6Z"/>
+  <text x="142" y="291" text-anchor="middle" font-size="22" font-weight="bold" fill="#B83620">?</text>
+  <text x="239" y="291" text-anchor="middle" font-size="20">8</text>
+  <path d="M337 160V201H514" fill="none" stroke="#B83620" stroke-width="2.6"/>
+  <path d="M337 160l-5 16h10Z" fill="#B83620"/>
+  <rect x="501" y="186" width="46" height="30" rx="4" fill="#B83620"/>
+  <text x="524" y="207" text-anchor="middle" font-size="17" font-weight="600" fill="white">F1</text>
+  <rect x="22" y="336" width="528" height="43" rx="5" fill="#FFF0EB"/>
+  <text x="40" y="364" font-family="Consolas, monospace" font-size="18" font-weight="bold" fill="#B83620">X 0→32   missing   ·    F1   wrong_direction</text>
+</g>
+<g transform="translate(604,12)">
+  <rect width="572" height="398" rx="12" fill="#FAFCFE" stroke="#C7D5E3"/>
+  <text x="30" y="39" font-size="19" font-weight="bold" fill="#00735A">B   /   RECHECK</text>
+  <text x="30" y="73" font-size="23" font-weight="600">D4 locates the slot</text>
+  <path d="M63 160H455V258H259V228H220V258H63Z" fill="#E1EBF4" stroke="#22394F" stroke-width="3" stroke-linejoin="round"/>
+  <g stroke="#8298AA" stroke-width="1.2"><path d="M63 263V314M220 263V314M259 263V314"/></g>
+  <path d="M63 300H220" fill="none" stroke="#00735A" stroke-width="2"/>
+  <path d="M63 300l12 -3v6ZM220 300l-12 -3v6Z" fill="#00735A"/>
+  <path d="M220 300H259" stroke="#22394F" stroke-width="1.5"/>
+  <path d="M220 300l9 -3v6ZM259 300l-9 -3v6Z"/>
+  <text x="142" y="291" text-anchor="middle" font-size="22" font-weight="bold" fill="#00735A">32</text>
+  <text x="239" y="291" text-anchor="middle" font-size="20">8</text>
+  <path d="M337 160V119H514" fill="none" stroke="#00735A" stroke-width="2.6"/>
+  <path d="M337 160l-5 -16h10Z" fill="#00735A"/>
+  <rect x="501" y="104" width="46" height="30" rx="4" fill="#00735A"/>
+  <text x="524" y="125" text-anchor="middle" font-size="17" font-weight="600" fill="white">F1</text>
+  <rect x="22" y="336" width="528" height="43" rx="5" fill="#E3F4EE"/>
+  <text x="40" y="364" font-family="Consolas, monospace" font-size="18" font-weight="bold" fill="#00735A">X 0→32   direct    ·    F1   inward</text>
+</g>
+</svg>
