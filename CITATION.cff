@@ -5,7 +5,7 @@ title: "zwcad-mechanical-mcp"
 authors:
   - family-names: "TKSBG"
     website: "https://github.com/TKSBG"
-version: "0.1.1"
+version: "0.1.2"
 repository-code: "https://github.com/TKSBG/zwcad-mechanical-mcp"
 url: "https://github.com/TKSBG/zwcad-mechanical-mcp"
 license: Apache-2.0

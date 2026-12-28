@@ -8,4 +8,4 @@ The MCP SDK and Pydantic are separate dependencies and retain their own licenses
 
 ## Citation
 
-TKSBG. [zwcad-mechanical-mcp](https://github.com/TKSBG/zwcad-mechanical-mcp), version 0.1.1. For a different revision, cite the version or commit actually used.
+TKSBG. [zwcad-mechanical-mcp](https://github.com/TKSBG/zwcad-mechanical-mcp), version 0.1.2. For a different revision, cite the version or commit actually used.

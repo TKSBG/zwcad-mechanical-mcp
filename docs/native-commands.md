@@ -56,7 +56,7 @@ MCP 客户端先枚举服务器公开的工具，再按工具的参数结构发�
 
 ## 4. 同一件教学轴，两套独立图样
 
-[中望机械版 2025 的 DS-002/B 对照 PDF](https://github.com/TKSBG/GB-Mechanical-Skills/blob/v0.2.0/examples/spindle/after.pdf) · [从 STEP 重建的图纸与复核报告](https://tksbg.github.io/GB-Mechanical-Skills/workbench/review.html)
+[中望机械版 2025 的 DS-002/B 对照 PDF](https://github.com/TKSBG/GB-Mechanical-Skills/blob/4be255c01fd3364866ad569c71f6708c52a949d8/examples/spindle/after.pdf) · [从 STEP 重建的图纸与复核报告](https://tksbg.github.io/GB-Mechanical-Skills/workbench/review.html)
 
 公开 PDF 与历史出图记录的 SHA-256 一致。
 
@@ -130,7 +130,7 @@ The CAD side must handle these states. The public server cannot operate the appl
 
 ### A reference drawing and a separate reconstruction
 
-The [ZWCAD Mechanical 2025 reference PDF for DS-002/B](https://github.com/TKSBG/GB-Mechanical-Skills/blob/v0.2.0/examples/spindle/after.pdf) matches the recorded SHA-256 digest shown above. The following observations come from the historical DWG reopen record and an offline reread of its DXF with the [public decoder](../zwcad_mechanical_mcp/dxf.py). Those native files are not distributed. The PDF supports visual comparison only.
+The [ZWCAD Mechanical 2025 reference PDF for DS-002/B](https://github.com/TKSBG/GB-Mechanical-Skills/blob/4be255c01fd3364866ad569c71f6708c52a949d8/examples/spindle/after.pdf) matches the recorded SHA-256 digest shown above. The following observations come from the historical DWG reopen record and an offline reread of its DXF with the [public decoder](../zwcad_mechanical_mcp/dxf.py). Those native files are not distributed. The PDF supports visual comparison only.
 
 | Reference drawing evidence | Observed result |
 |---|---|
