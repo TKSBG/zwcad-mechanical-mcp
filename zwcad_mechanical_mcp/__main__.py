@@ -3,6 +3,7 @@
 import argparse
 import json
 import sys
+from importlib.metadata import PackageNotFoundError, version
 from pathlib import Path
 from typing import Annotated, Any
 
@@ -88,7 +89,13 @@ def demo() -> dict[str, Any]:
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    try:
+        release = version("zwcad-mechanical-mcp")
+    except PackageNotFoundError:
+        release = "source"
+    parser.add_argument("--version", action="version",
+                        version=f"zwcad-mechanical-mcp {release} | TKSBG\nhttps://github.com/TKSBG/zwcad-mechanical-mcp")
     parser.add_argument("--demo", action="store_true", help="Print synthetic before/after evidence and exit")
     parser.add_argument("--root", type=Path, default=EXAMPLES, help="Trusted input folder (default: bundled examples)")
     parser.add_argument("--active-document", type=Path, help="Opt in to live counts for one absolute DWG/DXF path")

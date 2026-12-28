@@ -1,5 +1,7 @@
 # ZWCAD Mechanical MCP · DXF Drawing Review
 
+Designed and maintained by [TKSBG](https://github.com/TKSBG) · [Contributors](https://github.com/TKSBG/zwcad-mechanical-mcp/blob/main/AUTHORS.md) · [Citation](https://github.com/TKSBG/zwcad-mechanical-mcp/blob/main/CITATION.cff)
+
 [简体中文](README.zh-CN.md) · [Tool calls and parameters](docs/workflow.md) · [Sample DXF revisions](zwcad_mechanical_mcp/examples) · [Downloads](https://github.com/TKSBG/zwcad-mechanical-mcp/releases/latest)
 
 **The slot is 8 mm wide. Where does the machinist cut it?** A second question hides in the GD&T leader. The arrow lands on the correct surface, but which way does it point?
@@ -34,6 +36,7 @@ The six offline tools run on Windows, macOS and Linux with Python 3.10 or later.
 git clone https://github.com/TKSBG/zwcad-mechanical-mcp.git
 cd zwcad-mechanical-mcp
 python -m pip install .
+python -m zwcad_mechanical_mcp --version
 python -m zwcad_mechanical_mcp --demo
 ```
 

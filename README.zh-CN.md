@@ -1,5 +1,7 @@
 # 中望机械版 DXF 审图助手 · ZWCAD Mechanical MCP
 
+项目设计与维护 · [TKSBG](https://github.com/TKSBG)　·　[项目来源](https://github.com/TKSBG/zwcad-mechanical-mcp/blob/main/AUTHORS.md)　·　[引用信息](https://github.com/TKSBG/zwcad-mechanical-mcp/blob/main/CITATION.cff)
+
 [English](README.md) · [逐步调用与参数](docs/workflow.md) · [两版 DXF 样本](zwcad_mechanical_mcp/examples) · [下载发行版](https://github.com/TKSBG/zwcad-mechanical-mcp/releases/latest)
 
 **槽宽标了 8 mm，槽壁离左端还有多远？公差箭头落在正确的面上，方向也对吗？** 这个只读 MCP 服务让智能体沿着 DXF 里的尺寸界线、几何公差框和原生引线查证，返回可在 CAD 里定位的对象句柄、坐标和改版记录。
@@ -32,6 +34,7 @@ Python 3.10 及以上版本可在 Windows、macOS 或 Linux 运行六个离线�
 git clone https://github.com/TKSBG/zwcad-mechanical-mcp.git
 cd zwcad-mechanical-mcp
 python -m pip install .
+python -m zwcad_mechanical_mcp --version
 python -m zwcad_mechanical_mcp --demo
 ```
 

@@ -4,13 +4,15 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zwcad-mechanical-mcp"
-version = "0.1.0"
+version = "0.1.1"
+authors = [{name = "TKSBG"}]
+maintainers = [{name = "TKSBG"}]
 description = "Read-only MCP tools for ZWCAD Mechanical DXF inspection, dimension chains and GD&T review"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["mcp>=1.20,<2", "pydantic>=2.10,<3"]
 license = "Apache-2.0"
-license-files = ["LICENSE"]
+license-files = ["LICENSE", "AUTHORS.md"]
 keywords = ["zwcad", "engineering", "dxf", "mcp", "mechanical"]
 
 [project.optional-dependencies]
